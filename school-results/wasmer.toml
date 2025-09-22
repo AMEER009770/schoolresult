@@ -1,0 +1,14 @@
+[package]
+name = "school-results"
+version = "0.1.0"
+description = "نتيجة مدرسه الانبا شنوده - Wasmer WAGI"
+
+[dependencies]
+python = "3.11"
+
+[fs]
+"/data" = "./data"
+
+[[command]]
+route = "/"
+module = "app.py"
